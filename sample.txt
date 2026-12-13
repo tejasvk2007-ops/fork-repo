@@ -1,0 +1,1 @@
+This sample file was added for the CodeChef Git practice exercise.
